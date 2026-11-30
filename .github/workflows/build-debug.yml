@@ -27,8 +27,14 @@ jobs:
       - name: Prepare build scripts
         run: chmod +x ./build.sh ./src/gradlew
 
+      - name: Configure Git identity
+        run: |
+          git config --global user.name "GitHub Actions"
+          git config --global user.email "github-actions@users.noreply.github.com"
+
       - name: Apply original project patches
         run: ./build.sh
+
 
       - name: Build original debug APK
         working-directory: src
