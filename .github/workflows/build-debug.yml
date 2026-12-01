@@ -34,7 +34,12 @@ jobs:
 
       - name: Apply original project patches
         run: ./build.sh
-
+      - name: Apply Android 10 in-app language support
+        shell: bash
+        run: |
+          set -euo pipefail
+          chmod +x ./scripts/apply-app-language-support.sh
+          ./scripts/apply-app-language-support.sh
 
       - name: Build original debug APK
         working-directory: src
