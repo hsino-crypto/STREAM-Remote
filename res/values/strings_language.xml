@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_language">App language</string>
+    <string name="app_language_info">Choose the language used by STREAM Remote. The app will restart to apply your choice.</string>
+    <string name="language_system_default">System default</string>
+    <string name="language_arabic">Arabic</string>
+    <string name="language_english">English</string>
+</resources>
