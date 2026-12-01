@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_language">لغة التطبيق</string>
+    <string name="app_language_info">اختر لغة عرض تطبيق STREAM Remote. سيُعاد تشغيل التطبيق لتطبيق اختيارك.</string>
+    <string name="language_system_default">لغة النظام</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_english">الإنجليزية</string>
+</resources>
